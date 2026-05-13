@@ -1,1 +1,1 @@
-This is a sample file for the Software Engineering class.
+This is sample file for the Software Engineering class.
